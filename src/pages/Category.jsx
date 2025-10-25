@@ -80,7 +80,7 @@ const CategoryManagement = () => {
       setError(null)
       
       const response = await axios.post(
-        `${process.env.REACT_APP_API_URI}/api/newgenkart-create-category`,
+        `${process.env.REACT_APP_API_URI}/api/pixel-create-category`,
         {
           category_name: newCategory.name
         },
@@ -99,7 +99,7 @@ const CategoryManagement = () => {
         setNewCategory({ name: "", slug: "", status: "Active" })
       }
     } catch (err) {
-      setError(err.response?.data?.message)
+      setError(err.response?.data?.message || "Failed to create category")
     } finally {
       setIsSubmitting(false)
     }
