@@ -99,7 +99,7 @@ const CategoryManagement = () => {
         setNewCategory({ name: "", slug: "", status: "Active" })
       }
     } catch (err) {
-      setError(err.response?.data?.message || "Failed to create category")
+      setError(err.response?.data?.message)
     } finally {
       setIsSubmitting(false)
     }
