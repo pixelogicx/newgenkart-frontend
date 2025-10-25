@@ -80,7 +80,7 @@ const CategoryManagement = () => {
       setError(null)
       
       const response = await axios.post(
-        `${process.env.REACT_APP_API_URI}/api/pixel-create-category`,
+        `${process.env.REACT_APP_API_URI}/api/newgenkart-create-category`,
         {
           category_name: newCategory.name
         },
